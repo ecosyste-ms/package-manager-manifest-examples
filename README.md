@@ -1,6 +1,6 @@
 # Package Manager Manifest Examples
 
-A comprehensive collection of manifest and lockfile examples from package managers across different programming language ecosystems. This repository serves as documentation and reference for understanding the structure and features of various package management formats.
+A collection of manifest and lockfile examples from package managers across different programming language ecosystems. This repository serves as documentation and reference for understanding the structure and features of various package management formats.
 
 ## Who is this for?
 
@@ -11,7 +11,7 @@ A comprehensive collection of manifest and lockfile examples from package manage
 
 ## Purpose
 
-This repository provides:
+You might want to use this repository for:
 
 - **Real-world examples** of package manifest and lockfile formats
 - **Documentation** of package manager features and specifications
