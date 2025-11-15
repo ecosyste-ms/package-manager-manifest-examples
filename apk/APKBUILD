@@ -1,0 +1,28 @@
+# Maintainer: Your Name <email@example.com>
+pkgname=example-package
+pkgver=1.0.0
+pkgrel=0
+pkgdesc="An example Alpine package"
+url="https://example.com"
+arch="all"
+license="MIT"
+depends="musl libc6-compat"
+makedepends="gcc make"
+install=""
+subpackages="$pkgname-dev $pkgname-doc"
+source="https://example.com/$pkgname-$pkgver.tar.gz"
+builddir="$srcdir/$pkgname-$pkgver"
+
+build() {
+    cd "$builddir"
+    ./configure --prefix=/usr
+    make
+}
+
+package() {
+    cd "$builddir"
+    make DESTDIR="$pkgdir" install
+}
+
+sha512sums="abc123..."
+

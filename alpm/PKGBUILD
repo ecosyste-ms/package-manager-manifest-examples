@@ -1,0 +1,44 @@
+# Maintainer: Your Name <email@example.com>
+pkgname=example-package
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="An example Arch Linux package"
+arch=("x86_64")
+url="https://example.com"
+license=("MIT")
+depends=("glibc" "openssl")
+makedepends=("gcc" "make" "cmake")
+checkdepends=("python-pytest")
+optdepends=("python: for script support"
+            "ruby: for additional features")
+provides=("example")
+conflicts=("example-old")
+replaces=("example-old")
+backup=("etc/example/config.conf")
+source=("https://example.com/releases/$pkgname-$pkgver.tar.gz"
+        "example.service")
+sha256sums=("abc123..."
+            "def456...")
+
+prepare() {
+    cd "$pkgname-$pkgver"
+    # Apply patches if needed
+}
+
+build() {
+    cd "$pkgname-$pkgver"
+    ./configure --prefix=/usr
+    make
+}
+
+check() {
+    cd "$pkgname-$pkgver"
+    make test
+}
+
+package() {
+    cd "$pkgname-$pkgver"
+    make DESTDIR="$pkgdir/" install
+    install -Dm644 ../example.service "$pkgdir/usr/lib/systemd/system/example.service"
+}
+

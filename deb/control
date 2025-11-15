@@ -1,0 +1,12 @@
+Package: example-package
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: amd64
+Depends: libc6 (>= 2.34), libssl3 (>= 3.0.0)
+Maintainer: Your Name <email@example.com>
+Description: Short description of the package
+ This is a longer description that can span multiple lines.
+ Each continuation line should start with a space.
+Homepage: https://example.com
+

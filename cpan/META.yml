@@ -1,0 +1,22 @@
+name: Example-Module
+version: 1.00
+abstract: An example Perl module
+author: Your Name <email@example.com>
+license: perl_5
+distribution_type: module
+
+requires:
+  perl: 5.008
+  Moose: 2.00
+  DBI: 1.643
+  JSON: 4.00
+
+build_requires:
+  Test::More: 0.88
+  Module::Build: 0.42
+
+resources:
+  homepage: https://example.com
+  repository: https://github.com/user/Example-Module
+  bugtracker: https://github.com/user/Example-Module/issues
+

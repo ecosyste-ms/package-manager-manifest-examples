@@ -1,0 +1,11 @@
+[[deps.CSV]]
+deps = ["CodecZlib", "Dates", "FilePathsBase"]
+git-tree-sha1 = "abc123..."
+uuid = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+version = "0.10.11"
+
+[[deps.DataFrames]]
+deps = ["Compat", "DataAPI", "Future"]
+git-tree-sha1 = "def456..."
+uuid = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+version = "1.5.0"
