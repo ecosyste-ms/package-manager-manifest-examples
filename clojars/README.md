@@ -29,6 +29,9 @@ Clojars is the community repository for open source Clojure libraries. Clojure p
 | Filename | Type | Source | Features Demonstrated |
 |----------|------|--------|----------------------|
 | `project.clj` | Manifest | [bibliothecary fixtures](https://github.com/ecosyste-ms/bibliothecary/blob/main/spec/fixtures/project.clj) | Leiningen project with dependencies and plugins |
+| `project-clojure.clj` | Manifest | [clojure/clojure](https://github.com/clojure/clojure) | Clojure language itself |
+| `project-ring.clj` | Manifest | [ring-clojure/ring](https://github.com/ring-clojure/ring) | Popular web library |
+| `deps-core-async.edn` | Manifest | [clojure/core.async](https://github.com/clojure/core.async) | Async library using deps.edn |
 
 ## Package Managers
 

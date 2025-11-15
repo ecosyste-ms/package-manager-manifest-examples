@@ -35,6 +35,9 @@ Dub is the official package and build manager for the D programming language. It
 | Filename | Type | Source | Features Demonstrated |
 |----------|------|--------|----------------------|
 | `dub.json` | Manifest | [bibliothecary fixtures](https://github.com/ecosyste-ms/bibliothecary/blob/main/spec/fixtures/dub.json) | Dependencies with optional packages, configurations |
+| `dub-vibed.json` | Manifest | [vibe-d/vibe.d](https://github.com/vibe-d/vibe.d) | Popular web framework for D |
+| `dub-dub.json` | Manifest | [dlang/dub](https://github.com/dlang/dub) | Dub package manager itself |
+| `dub-diet.sdl` | Manifest (SDL) | [rejectedsoftware/diet-ng](https://github.com/rejectedsoftware/diet-ng) | SDL format example |
 
 ## Package Manager
 
