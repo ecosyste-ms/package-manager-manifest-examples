@@ -91,7 +91,7 @@ Please ensure examples are properly attributed to their source projects.
 
 Examples are sourced from:
 
-- [Bibliothecary](https://github.com/ecosyste-ms/bibliothecary/tree/main/spec/fixtures) - Libraries.io parser with comprehensive test cases
+- [Bibliothecary](https://github.com/ecosyste-ms/bibliothecary/tree/main/spec/fixtures) - Ecosyste.ms dependency parser library
 - [Trivy](https://github.com/aquasecurity/trivy) - Aqua Security's vulnerability scanner
 - [Syft](https://github.com/anchore/syft) - Anchore's SBOM generation tool
 - [OSV-Scanner](https://github.com/google/osv-scanner) - Google's vulnerability scanner
